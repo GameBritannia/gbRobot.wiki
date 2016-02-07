@@ -17,6 +17,14 @@ Simple text block, used for sponsor messages and other non fancy things.
 
 Displays message with time channel has been live for. Assuming this has to be pulled from general Twitch API rather than IRC.
 
+### MMR Roll
+
+     !mmr
+
+Rolls a number between 1-9999 and outputs a message telling the instigating user their 'MMR'.
+
+>'Username''s MMR is xxxx
+
 ## Auto Execs
 
 ### Follower Notifications
