@@ -24,3 +24,7 @@ Displays message with time channel has been live for. Assuming this has to be pu
 Detects follows and plays suitable message.
 
 >Thanks for following 'Username'! :D
+
+Plays maximum of once per minute and seperates out follower names as appropriate.
+
+>Thanks for following 'User1', 'User2' & 'User3' <3
